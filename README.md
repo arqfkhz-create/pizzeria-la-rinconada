@@ -1,16 +1,68 @@
-# React + Vite
+# Pizzería La Rinconada
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web de **pedidos online** para la Pizzería La Rinconada. Permite recorrer el menú por categorías, ver el detalle de cada plato, armar el pedido en un carrito y confirmarlo de forma simple desde cualquier dispositivo.
 
-Currently, two official plugins are available:
+Proyecto final del curso de React – Carrera Full Stack (Coderhouse).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- Menú de productos organizado por categorías (pizzas, empanadas, bebidas, postres)
+- Detalle de cada producto con foto, descripción y precio
+- Carrito de compras para armar el pedido
+- Confirmación del pedido con los datos del cliente
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologías
 
-## Expanding the ESLint configuration
+- [React](https://react.dev/): librería para construir la interfaz
+- [Vite](https://vite.dev/): entorno de desarrollo y build
+- [Tailwind CSS](https://tailwindcss.com/): estilos con clases utilitarias
+- JavaScript (ES6+)
+- HTML5
+- Git y GitHub: control de versiones
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Cómo ejecutarlo
+
+### Requisitos
+
+- [Node.js](https://nodejs.org/) 20.19 o superior
+- npm (viene incluido con Node.js)
+
+### Pasos
+
+1. Clonar el repositorio:
+   ```bash
+   git clone https://github.com/arqfkhz-create/pizzeria-la-rinconada.git
+   ```
+2. Entrar a la carpeta del proyecto:
+   ```bash
+   cd pizzeria-la-rinconada
+   ```
+3. Instalar las dependencias:
+   ```bash
+   npm install
+   ```
+4. Iniciar el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
+5. Abrir en el navegador: [http://localhost:5173](http://localhost:5173)
+
+### Otros comandos
+
+| Comando | Descripción |
+|---|---|
+| `npm run build` | Genera la versión de producción en la carpeta `dist` |
+| `npm run preview` | Sirve localmente la versión de producción |
+| `npm run lint` | Revisa el código con ESLint |
+
+## Flujo de trabajo con Git
+
+- `main`: versión estable del proyecto
+- `feature/*`: desarrollo de nuevas funcionalidades
+- `docs/*`: cambios de documentación
+
+Cada cambio se desarrolla en su propia rama y se integra a `main` con `git merge --no-ff`.
+
+## Autor
+
+**Frederick Hernandez**
