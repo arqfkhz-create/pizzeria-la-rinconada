@@ -15,7 +15,6 @@ Proyecto final del curso de React – Carrera Full Stack (Coderhouse).
 
 - [React](https://react.dev/): librería para construir la interfaz
 - [Vite](https://vite.dev/): entorno de desarrollo y build
-- [Tailwind CSS](https://tailwindcss.com/): estilos con clases utilitarias
 - JavaScript (ES6+)
 - HTML5
 - Git y GitHub: control de versiones
