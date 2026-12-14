@@ -3,3 +3,35 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+.lista {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  width: 220px;
+}
+
+.fav {
+  border:none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: gray;
+}
+
+.fav-activo {
+  color: red;
+}
+
+.contador {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
