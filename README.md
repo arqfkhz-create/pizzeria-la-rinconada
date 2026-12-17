@@ -62,6 +62,14 @@ Proyecto final del curso de React – Carrera Full Stack (Coderhouse).
 
 Cada cambio se desarrolla en su propia rama y se integra a `main` con `git merge --no-ff`.
 
+## Gestión del estado (contador y favorito)
+
+El estado vive en el componente `Item.jsx`, así que cada tarjeta de producto tiene su propio contador y su propio favorito, independientes de las demás.
+
+- **Cantidad:** `useState(0)`. `handleSumar` y `handleRestar` usan la forma funcional del setter (`prev => prev + 1`) para calcular el valor nuevo a partir del anterior. `handleRestar` no permite bajar de 0 (`prev > 0 ? prev - 1 : 0`).
+- **Favorito:** `useState(false)`. `toggleFavorito` invierte el booleano con `prev => !prev`. El botón usa una clase condicional (`fav` / `fav fav-activo`) para cambiar de gris a rojo.
+- **Inmutabilidad:** el estado nunca se modifica directamente (por ejemplo, `cantidad = cantidad + 1`). Siempre se actualiza con su setter, desde los eventos `onClick`.
+
 ## Autor
 
 **Frederick Hernandez**
