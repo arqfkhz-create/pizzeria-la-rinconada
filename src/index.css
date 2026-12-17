@@ -4,7 +4,7 @@
   box-sizing: border-box;
 }
 
-.lista {
+.list {
   display: flex;
   gap: 16px;
   flex-wrap: wrap;

@@ -1,7 +1,13 @@
-import Header from './components/Header'
+import Header from './components/layout/Header'
+import ItemList from './components/products/ItemList'
 
 function App() {
-  return <Header />
+  
+  return 
+    <>
+      <Header />
+      <ItemList />
+    </>
 }
 
 export default App
