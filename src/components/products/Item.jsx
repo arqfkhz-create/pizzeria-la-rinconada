@@ -26,7 +26,7 @@ function Item ({nombre, descripcion, precio}) {
 
             <button
                 className={esFavorito ? "fav fav-activo" : "fav"}
-                onClick={toggleFavorite}>♥
+                onClick={toggleFavorito}>♥
             </button>
 
             <div className = "contador">

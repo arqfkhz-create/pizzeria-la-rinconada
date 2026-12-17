@@ -3,11 +3,14 @@ import ItemList from './components/products/ItemList'
 
 function App() {
   
-  return 
+  return (
     <>
       <Header />
-      <ItemList />
+      <main>
+        <ItemList />
+      </main>
     </>
+  )
 }
 
 export default App
