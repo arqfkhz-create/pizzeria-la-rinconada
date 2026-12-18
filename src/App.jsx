@@ -1,7 +1,11 @@
-import Header from './components/Header'
+import Header from './components/layout/Header'
 
 function App() {
-  return <Header />
+  return ( 
+    <>
+        <Header />
+    </>
+  )
 }
 
 export default App
