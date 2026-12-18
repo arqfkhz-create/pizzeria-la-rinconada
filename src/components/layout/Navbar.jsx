@@ -1,6 +1,6 @@
 import CartWidget from './CartWidget'
 
-fuction Navbar() {
+function Navbar() {
     return (
         <nav className="flex align-center justify-between py-4 bg-red-700 text-white">
             <h1 className="text-2xl font-bold">Pizzería La Rinconada</h1>
