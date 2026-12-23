@@ -1,7 +1,9 @@
+import Navbar from "./Navbar"
+
 function Header() {
   return (
     <header>
-      <h1>Pizzería La Rinconada</h1>
+      <Navbar />
     </header>
   )
 }
