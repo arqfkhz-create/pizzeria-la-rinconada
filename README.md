@@ -18,6 +18,8 @@ Proyecto final del curso de React – Carrera Full Stack (Coderhouse).
 - JavaScript (ES6+)
 - HTML5
 - Git y GitHub: control de versiones
+- [Tailwind CSS](https://tailwindcss.com/): estilos con clases utilitarias
+- [React Icons](https://react-icons.github.io/react-icons/): íconos del carrito y del menú
 
 ## Cómo ejecutarlo
 
@@ -61,6 +63,13 @@ Proyecto final del curso de React – Carrera Full Stack (Coderhouse).
 - `docs/*`: cambios de documentación
 
 Cada cambio se desarrolla en su propia rama y se integra a `main` con `git merge --no-ff`.
+
+## Componentes
+
+- **Header** (`components/layout/Header.jsx`): encabezado del sitio, contiene el `Navbar`.
+- **Navbar** (`components/layout/Navbar.jsx`): nombre de la pizzería, categorías de productos (Pizzas, Empanadas, Combos, Bebidas) y el `CartWidget`. En celular, las categorías se muestran en un menú desplegable que se abre y cierra con un botón (`useState`).
+- **CartWidget** (`components/layout/CartWidget.jsx`): ícono del carrito con un número que indica la cantidad de productos. Recibe la cantidad por la prop `cantidad`.
+- **ItemListContainer** (`components/products/ItemListContainer.jsx`): contenedor principal. Por ahora muestra el mensaje de bienvenida que recibe por la prop `greeting`.
 
 ## Autor
 
